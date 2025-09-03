@@ -1,0 +1,2 @@
+2025-06-10 00:40:35.608 [lettuce-nioEventLoop-4-2] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [127.0.0.1:6379]: Connection refused: no further information: /127.0.0.1:6379
+2025-06-10 00:40:41.557 [SpringContextShutdownHook] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [127.0.0.1:6379]: java.util.concurrent.CancellationException

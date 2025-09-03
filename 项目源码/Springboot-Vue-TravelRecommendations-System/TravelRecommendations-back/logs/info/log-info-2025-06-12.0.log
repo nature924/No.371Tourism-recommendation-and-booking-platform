@@ -1,0 +1,63 @@
+2025-06-12 09:32:25.024 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Starting BackendApplication using Java 1.8.0_201 on DESKTOP-H6TR2S3 with PID 27064 (D:\桌面\新建文件夹\旅游推荐系统\源代码\backend-Api\target\classes started by 坤 in D:\桌面\新建文件夹\旅游推荐系统\源代码\backend-Api)
+2025-06-12 09:32:25.028 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - The following profiles are active: dev
+2025-06-12 09:32:25.079 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-06-12 09:32:25.079 [restartedMain] INFO  o.s.b.d.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-06-12 09:32:25.724 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-06-12 09:32:25.726 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-06-12 09:32:25.757 [restartedMain] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2025-06-12 09:32:26.303 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-06-12 09:32:26.311 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-06-12 09:32:26.311 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-06-12 09:32:26.311 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.41]
+2025-06-12 09:32:26.394 [restartedMain] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-06-12 09:32:26.394 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1314 ms
+2025-06-12 09:32:26.717 [restartedMain] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-06-12 09:32:27.633 [restartedMain] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-06-12 09:32:29.255 [restartedMain] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Initializing ExecutorService 'applicationTaskExecutor'
+2025-06-12 09:32:29.456 [restartedMain] INFO  o.s.b.d.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-06-12 09:32:29.489 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-06-12 09:32:29.510 [restartedMain] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-06-12 09:32:29.517 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - Started BackendApplication in 4.899 seconds (JVM running for 6.106)
+2025-06-12 09:32:29.519 [restartedMain] INFO  com.shanzhu.tourism.BackendApplication - =====================项目后端启动成功============================
+2025-06-12 09:33:02.415 [http-nio-8080-exec-5] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-12 09:33:02.415 [http-nio-8080-exec-5] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-06-12 09:33:02.415 [http-nio-8080-exec-5] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-06-12 09:34:23.794 [http-nio-8080-exec-29] INFO  c.s.t.c.attractions.SysAttractionsController - 获取推荐景点请求，JWT用户ID: d97f5bcc9b06e080d743554ef38b2b2d, 请求头用户ID: d97f5bcc9b06e080d743554ef38b2b2d
+2025-06-12 09:34:23.814 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始获取推荐景点，用户ID: d97f5bcc9b06e080d743554ef38b2b2d, 是否启用推荐算法: true
+2025-06-12 09:34:23.818 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法已启用，开始计算个性化推荐
+2025-06-12 09:34:23.824 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到评论数据数量: 5
+2025-06-12 09:34:23.825 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的评分数据数量: 5
+2025-06-12 09:34:23.825 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 开始执行推荐算法，用户ID: d97f5bcc9b06e080d743554ef38b2b2d, 评分数据数量: 5
+2025-06-12 09:34:23.833 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 推荐算法返回结果数量: 4
+2025-06-12 09:34:23.842 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 获取到景点数据数量: 8
+2025-06-12 09:34:23.842 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 转换后的产品数据数量: 8
+2025-06-12 09:34:23.856 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 成功获取推荐景点，数量: 4
+2025-06-12 09:34:23.856 [http-nio-8080-exec-29] INFO  c.s.tourism.service.impl.SysAttractionsServiceImpl - 返回推荐景点，数量: 4
+2025-06-12 09:34:23.856 [http-nio-8080-exec-29] INFO  c.s.t.c.attractions.SysAttractionsController - 为用户 d97f5bcc9b06e080d743554ef38b2b2d 推荐了 4 个景点
+2025-06-12 09:35:06.428 [http-nio-8080-exec-47] INFO  com.shanzhu.tourism.handle.MyMetaObjectHandler - 公共字段自动填充[insert]...
+2025-06-12 09:35:31.363 [http-nio-8080-exec-58] INFO  com.shanzhu.tourism.handle.MyMetaObjectHandler - 公共字段自动填充[update]...
+2025-06-12 09:35:31.368 [http-nio-8080-exec-58] INFO  com.shanzhu.tourism.handle.MyMetaObjectHandler - 公共字段自动填充[insert]...
+2025-06-12 09:36:11.876 [http-nio-8080-exec-69] INFO  com.shanzhu.tourism.handle.MyMetaObjectHandler - 公共字段自动填充[insert]...
+2025-06-12 09:38:02.028 [lettuce-nioEventLoop-4-6] INFO  io.lettuce.core.protocol.CommandHandler - null Unexpected exception during request: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:380)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:253)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1134)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:719)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:655)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:581)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:493)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:989)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:748)
+2025-06-12 09:38:02.075 [lettuce-eventExecutorLoop-1-3] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was /127.0.0.1:6379
+2025-06-12 09:38:04.331 [SpringContextShutdownHook] INFO  o.s.scheduling.concurrent.ThreadPoolTaskExecutor - Shutting down ExecutorService 'applicationTaskExecutor'
+2025-06-12 09:38:04.331 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2025-06-12 09:38:04.331 [SpringContextShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
